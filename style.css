@@ -1,0 +1,704 @@
+ /* RESET */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    overflow-x: hidden;
+    font-family: Arial, sans-serif;
+}
+
+/* ================= NAVBAR TOP ================= */
+ .navbar{
+    width: 100%;
+    height: 50px;
+    background-image: url(red.jfif);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    position: relative;
+    z-index: 1000; /* IMPORTANT */
+}
+ 
+
+.navbar p{
+    color: white;
+    font-weight: 600;
+    font-size: 18px;
+}
+
+/* ================= NAVBAR MAIN ================= */
+.navbar2{
+    width: 100%;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+    position: relative;
+    background-color: white;
+}
+
+/* LEFT SIDE BUTTONS */
+.left{
+    display: flex;
+    gap: 15px;
+}
+
+/* BUTTONS */
+.btn1, .btn2{
+    width: 170px;
+    height: 50px;
+    border-radius: 15px;
+    border: 2px solid black;
+    background-image: url(yellow.jfif);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 5px 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn1:hover, .btn2:hover{
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(255,140,0,0.6);
+}
+
+/* ICON */
+.icon{
+    height: 20px;
+}
+
+/* TEXT */
+.content{
+    font-weight: 700;
+    font-size: 14px;
+}
+
+/* ================= LOGO CENTER ================= */
+.logo{
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    top: -10px;
+    z-index: 9999;
+}
+
+.logo img{
+    height: 150px;
+    transition: 0.3s;
+}
+
+.logo img:hover{
+    transform: scale(1.1);
+}
+
+/* ================= CART RIGHT ================= */
+.cart{
+    height: 70px;
+    cursor: pointer;
+    transition: 0.3s;
+     margin-right: -20px;
+}
+
+.cart:hover{
+    transform: scale(1.1);
+}
+
+/* ================= HERO ================= */
+.hero {
+    width: 100%;
+    height: 700px;
+    overflow: hidden;
+}
+
+.slider {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+.slide {
+    position: absolute;
+    inset: 0;
+    background-size: cover;
+    background-position: center;
+    opacity: 0;
+    animation: slideShow 9s infinite;
+}
+
+/* IMAGES */
+.s1 { background-image: url("hero5.png"); animation-delay: 0s; }
+.s2 { background-image: url("hero3.png"); animation-delay: 3s; }
+.s3 { background-image: url("hero2.png"); animation-delay: 6s; }
+
+/* ANIMATION */
+@keyframes slideShow {
+    0%, 33% {
+        opacity: 1;
+        transform: scale(1.05);
+    }
+    34%, 100% {
+        opacity: 0;
+        transform: scale(1.05);
+    }
+}
+
+ 
+@media (max-width: 768px){
+
+    .navbar2{
+        height: 80px;
+        padding: 0 20px;
+    }
+
+    .logo img{
+        height: 90px;
+    }
+
+    .cart{
+        height: 45px;
+    }
+
+    .btn1, .btn2{
+        width: 140px;
+        height: 45px;
+    }
+
+    .content{
+        font-size: 12px;
+    }
+}
+ 
+ 
+.category-bar {
+    position: sticky;    
+    top: 0;              
+    z-index: 500;
+    width: 100%;
+    height: auto;
+    background-image: url(red.jfif);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center; 
+    overflow-x: auto;
+    overflow-y: hidden;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 12px 0;
+    white-space: nowrap;  
+}
+ 
+ 
+
+ 
+.category-container {
+    display: flex;
+    flex-wrap: nowrap;       
+    width: max-content;      
+    gap: 25px;
+    padding: 0 30px;
+}
+
+.category-container a {
+    flex: 0 0 auto;         
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 650;
+    padding: 10px 20px;
+    border-radius: 8px;
+    transition: 0.3s ease;
+}
+
+.category-container a:hover {
+    background-image: url(yellow.jfif);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    transform: translateY(-2px);
+    color:black 
+}
+
+  
+ .search-box {
+    position: relative;
+    width: 60%;
+    margin: 30px 220px;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 15px 55px 15px 25px;  
+    
+    border-radius: 40px;
+    border: 2px solid #d62828;
+    font-size: 16px;
+    outline: none;
+}
+ 
+.search-icon {
+    position: absolute;
+    right: 35px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 22px;    
+    height: 22px;   
+    cursor: pointer;
+}
+
+
+
+ 
+.banner-content {
+    margin: 40px 80px;
+    height: 300px;
+    border-radius: 25px;
+    background-image: url(sec1banner.png);  
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+ 
+ .menu-section {
+    padding: 60px 80px;
+}
+
+ 
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+ 
+.menu-card {
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    padding-bottom: 20px;
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+    cursor: pointer;
+    border: 3px solid transparent;
+}
+
+.menu-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+    border-color: #d62828; 
+}
+ 
+.menu-img {
+    height: 180px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 13px 13px 0 0;
+}
+ 
+.menu-card h3 {
+    padding: 15px;
+    font-size: 18px;
+    margin: 0;
+    font-family :Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+ 
+.price-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 15px;
+}
+
+ 
+.price {
+    font-weight: bold;
+    color: #d62828;
+     font-family   :'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+ 
+.add-btn {
+    background: #d62828;
+    color: white;
+    border: none;
+    padding: 6px 18px;
+    border-radius: 20px;
+    font-size: 13px;
+     font-family :Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.add-btn:hover {
+    background: #a4161a;
+    transform: scale(1.08);
+}
+
+.banner-content-2 {
+    margin: 40px 80px;
+    height: 330px;
+    border-radius: 25px;
+    background-image: url(sec2banner.png);  
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+ 
+
+ .banner-content-3 {
+    margin: 40px 80px;
+    height: 330px;
+    border-radius: 25px;
+    background-image: url(sec3banner.png);  
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.banner-content-4 {
+    margin: 40px 80px;
+    height: 330px;
+    border-radius: 25px;
+    background-image: url(sec4banner.png);  
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.banner-content-5 {
+    margin: 40px 80px;
+    height: 330px;
+    border-radius: 25px;
+    background-image: url(sec5banner.png);  
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.banner-content-6 {
+    margin: 40px 80px;
+    height: 330px;
+    border-radius: 25px;
+    background-image: url(sec6banner.png);  
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.banner-content-7 {
+    margin: 40px 80px;
+    height: 330px;
+    border-radius: 25px;
+    background-image: url(sec7banner.png);  
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.banner-content-8 {
+    margin: 40px 80px;
+    height: 330px;
+    border-radius: 25px;
+    background-image: url(sec8banner.png);  
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.banner-content-9 {
+    margin: 40px 80px;
+    height: 340px;
+    border-radius: 25px;
+    background-image: url(sec9banner.png);  
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.banner-content-10 {
+    margin: 40px 80px;
+    height: 330px;
+    border-radius: 25px;
+    background-image: url(sec10banner.png);  
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.banner-content-11 {
+    margin: 40px 80px;
+    height: 360px;
+    border-radius: 25px;
+    background-image: url(sec11banner.png);  
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+ 
+ 
+.content-section {
+    background: #f5f5f5;
+    padding: 80px 10%;
+}
+
+.content-section h1 {
+    font-size: 48px;
+    font-weight: 400;
+    color: #222;
+    margin-bottom: 25px;
+    line-height: 1.2;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.content-section p {
+    font-size: 20px;
+    color: #333;
+    max-width: 1270px;
+    line-height: 1.7;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+  
+
+
+#bbq{
+    scroll-margin-top: 100px;
+}
+#seafood{
+    scroll-margin-top: 100px;
+}
+
+#Burgers{
+    scroll-margin-top: 100px;
+}
+#sandwich{
+    scroll-margin-top: 100px;
+}
+#Pasta{
+    scroll-margin-top: 100px;
+}
+#Noodles{
+    scroll-margin-top: 100px;
+}
+#fries{
+    scroll-margin-top: 100px;
+}
+#salad{
+    scroll-margin-top: 100px;
+}
+#pizza{
+    scroll-margin-top: 100px;
+}
+#desert{
+    scroll-margin-top: 100px;
+}
+#coldrink{
+    scroll-margin-top: 100px;
+}
+
+.footer {
+    background-image: url(red.jfif);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    /* background: linear-gradient(to top, #000000, #1a0000); */
+    color: #fff;
+    padding-top: 30px;
+    font-family: sans-serif;
+}
+
+ 
+
+ 
+.footer-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 30px;
+    padding: 40px 60px;
+}
+
+ 
+.footer-col h3 {
+    color: orange;
+    margin-bottom: 15px;
+}
+
+.footer-col ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-col ul li {
+    margin: 8px 0;
+}
+
+.footer-col ul li a {
+    text-decoration: none;
+    color: #ccc;
+    transition: 0.3s;
+}
+
+.footer-col ul li a:hover {
+    color: orange;
+    padding-left: 5px;
+}
+
+ .logo2 {
+  font-size: 22px;
+  font-weight: bold;
+  color: orange;
+  text-decoration: none;
+  display: inline-block;
+  margin-bottom: 10px;
+}
+
+.logo2:hover {
+  color: #ff4500;
+}
+
+/* 🔥 Bottom */
+.footer-bottom {
+    text-align: center;
+    padding: 15px;
+    border-top: 1px solid #f08d1c;
+    font-size: 13px;
+}
+
+/* RESET */
+.footer-bottom {
+    text-align: center;
+    padding: 15px;
+    border-top: 1px solid #f08d1c;
+    font-size: 13px;
+}
+
+
+/* ================= MOBILE RESPONSIVE ================= */
+
+@media (max-width: 1200px){
+
+    .search-box{
+        width: 80%;
+    }
+
+    .menu-section{
+        padding: 50px 40px;
+    }
+}
+
+@media (max-width: 992px){
+
+    .navbar2{
+        height: auto;
+        padding: 15px 20px;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .left{
+        width: 100%;
+        justify-content: center;
+        order: 2;
+    }
+
+    .logo{
+        position: static;
+        transform: none;
+        order: 1;
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }
+
+    .logo img{
+        height: 120px;
+    }
+
+    .cart{
+        order: 3;
+        margin: 0 auto;
+        height: 55px;
+    }
+
+    .hero{
+        height: 500px;
+    }
+
+    .menu-grid{
+        grid-template-columns: repeat(3,1fr);
+    }
+}
+
+@media (max-width: 768px){
+
+    .navbar{
+        height: auto;
+        padding: 12px;
+        text-align: center;
+}
+}
